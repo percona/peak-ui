@@ -5,6 +5,13 @@
 
 # Peak UI
 
+> [!IMPORTANT]
+> Peak UI has moved to the [PMM repository](https://github.com/percona/pmm/tree/main/ui/packages/peak-ui), at `ui/packages/peak-ui`, and this repository no longer gets updates.
+>
+> - **Changes:** open pull requests against [percona/pmm](https://github.com/percona/pmm), and report bugs in [PMM Jira](https://perconadev.atlassian.net/projects/PMM).
+> - **Releases:** the npm name stays `@percona/peak-ui`. 1.0.33 is the last version from this repository; every PMM release now publishes it at the PMM version (`3.x.y`).
+> - **Storybook:** the current catalog is on [Chromatic](https://main--6a31152ea29e3a78e1060595.chromatic.com/).
+
 Peak UI (`@percona/peak-ui`) is Percona's React component library built on top of [MUI v7](https://mui.com/). It provides themed UI components, design tokens, and [react-hook-form](https://react-hook-form.com/)-integrated form inputs for Percona products, with theme variants, such as PMM (for Percona Monitoring and Management native UI).
 
 Browse the components in [Storybook](https://percona.github.io/peak-ui/).
